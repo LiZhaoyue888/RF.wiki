@@ -14,7 +14,7 @@ spdlog::info("123");使用全局日志记录器，默认输出到控制台
 - 没有异常处理，不抛出异常
 - 默认等到缓冲区满了才刷新到文件
 ### 代码使用示例，方便后续直接复制用
-
+``c++
 void init_spdlog(char** argv)
 {
     //pythonTest();
@@ -41,3 +41,4 @@ void init_spdlog(char** argv)
         std::cout << "Log initialization failed: " << ex.what() << std::endl;
     }
 }
+``
